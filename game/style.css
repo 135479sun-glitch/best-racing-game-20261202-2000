@@ -1,0 +1,5 @@
+html, body { margin: 0; padding: 0; background: #070a10; }
+body { display: flex; justify-content: center; align-items: flex-start; min-height: 100vh; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { width: 1280px; max-width: 100vw; }
+canvas { display: block; width: 100%; height: auto; background: #1d5c33; }
+.hint { color: #8b93a3; text-align: center; font-size: 13px; margin: 10px 0 20px; letter-spacing: 0.04em; }
